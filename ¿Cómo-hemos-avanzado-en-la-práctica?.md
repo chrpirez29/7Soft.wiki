@@ -6,7 +6,7 @@ Para empezar hemos creado una empresa que desarrolla software llamada 7Soft junt
 
 En ella hemos explicado un poco por encima quienes somos:
 
-     - **Home**: Es una página introductoria que indica quiénes son los componentes de la empresa y hacia donde va dirigida.
-     - **Infraestructura**: Intentamos ser transparentes e informamos a nuestros clientes sobre cómo funcionamos y los
+     - **Home** : Es una página introductoria que indica quiénes son los componentes de la empresa y hacia donde va dirigida.
+     - **Infraestructura** : Intentamos ser transparentes e informamos a nuestros clientes sobre cómo funcionamos y los
        gastos que tiene nuestra empresa mensualmente.
      -
