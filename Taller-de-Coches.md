@@ -38,3 +38,37 @@ Indicamos toda la información relativa acerca del software utilizado en el desa
      - Versión 1.0: Indicamos las versiones y las técnicas que seguiremos para asegurar el desarrollo y la integridad
        del proyecto.
      - Versión 1.0.1: Añadimos el Versioning a nuestra versión anterior.
+
+## [Asignación de Tareas - Proceso Unificado de Desarrollo - Agenda](https://docs.google.com/spreadsheets/d/11MZoiZSs2x01xpgbXsw9wXicoiz-Muhp6I6KFZ6V1Mg/edit#gid=752963104)
+
+### Asignación de Tareas
+
+En este apartado hemos identificado la prioridad de nuestros requisitos funcionales a modelar en cada Caso de Uso.
+
+Gracias a ello hemos identificado cuales de nuestras iteraciones podemos realizar paralelamente a la hora de desarrollar nuestros proyecto software, las cuales serán la iteración 2,3 y 4.
+
+### Proceso Unificado de Desarrollo
+
+PUD es una  metodología de desarrollo para transformar los requisitos de usuario en un sistema software.
+
+Gracias a esta metodología de desarrollo hemos logrado organizar nuestro proyecto software en iteraciones que ayudarán a su desarrollo de una forma estructurada y organizada, reduciendo costes y distribuyendo el trabajo entre los miembros del equipo de forma equitativa.
+
+Hemos diseñado una alternativa que esta aún más optimizada que la que vamos a tratar en el proyecto pero que quizás es más compleja de llevar a cabo, por tanto hemos optado por la primera opción.
+
+### Agenda
+
+Es la planificación del proyecto.
+
+Aquí podemos ver el esfuerzo y el coste que nos supondrá cada iteración y las fechas de comienzo y entrega de cada una de estas.
+
+     - Versión 1.1.0: Aquí identificamos una iteración más ya que no teniamos bien claro cual era el nº de iteraciones
+       que debiamos elegir. Concretamente nuestro problema estaba en la iteración 1 que no sabiamos si debía ser el
+       caso de uso más crítico o si formaba parte de la fase de construcción (pero teníamos un vacío en la fase de
+       Elaboración que no sabiamos con qué rellenar). (FALTA DE ESTUDIO)
+     - Versión 1.1.1: Gracias al estudio dedicado las semanas previas al examen nos dimos cuenta de que la fase de
+       elaboración estaba compuesta por el/los caso/s de uso más críticos de nuestro proyecto, por tanto remodelamos
+       la planificación para abarcar este problema y de esta forma solventarlo.
+
+La iteración 0 nos ha resultado un tanto compleja ya que nos ha costado identificar cuales eran los diferentes procesos que compondrían nuestro proyecto basandonos en el Modelo de Referencia ISO/IEC 12207.
+
+La iteración 1 hubiese sido mucho más sencilla de realizar si hubiesemos estudiado más a fondo cual era su objetivo principal.
