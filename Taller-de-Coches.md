@@ -39,7 +39,7 @@ Indicamos toda la información relativa acerca del software utilizado en el desa
        del proyecto.
      - Versión 1.0.1: Añadimos el Versioning a nuestra versión anterior.
 
-## [Asignación de Tareas - Proceso Unificado de Desarrollo - Agenda](https://docs.google.com/spreadsheets/d/11MZoiZSs2x01xpgbXsw9wXicoiz-Muhp6I6KFZ6V1Mg/edit#gid=752963104)
+## [Asignación de Tareas - Proceso Unificado de Desarrollo - Agenda - Planning Póker](https://docs.google.com/spreadsheets/d/11MZoiZSs2x01xpgbXsw9wXicoiz-Muhp6I6KFZ6V1Mg/edit#gid=752963104)
 
 ### Asignación de Tareas
 
@@ -72,3 +72,11 @@ Aquí podemos ver el esfuerzo y el coste que nos supondrá cada iteración y las
 La iteración 0 nos ha resultado un tanto compleja ya que nos ha costado identificar cuales eran los diferentes procesos que compondrían nuestro proyecto basandonos en el Modelo de Referencia ISO/IEC 12207.
 
 La iteración 1 hubiese sido mucho más sencilla de realizar si hubiesemos estudiado más a fondo cual era su objetivo principal.
+
+### Planning Póker
+
+Nos ayuda a estimar el esfuerzo que se le asignará a cada iteración (que contendrá un requisito funcional) de nuestro proyecto. Es una metodología que se realiza de forma colaborativa entre los miembros del equipo de trabajo.
+
+## GitHub
+
+La [_técnica Kanban_](https://github.com/chrpirez29/7Soft/projects/1) nos ha ayudado a planificar las tareas a realizar en nuestro proyecto software.
