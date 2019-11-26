@@ -1,5 +1,3 @@
-**¡Bienvenidos a la Wiki de 7Soft!**
-
 En este post explicaremos con detalle los avances que hemos realizado en nuestro proyecto del taller de coches.
 
 Para empezar hemos creado una empresa que desarrolla software llamada 7Soft junto con una página web.
