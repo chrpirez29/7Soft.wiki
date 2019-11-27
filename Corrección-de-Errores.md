@@ -10,3 +10,6 @@
      - Hemos olvidado añadir un diagrama de secuencia a dicha iteración, será añadido en este momento.
      - Debemos diseñar e implementar una clase objeto "Almacén" que supone dependencias entre las iteraciones 2, 3 y 4.
 
+## Iteración 2, 3 y 4
+
+     - Completadas correctamente.
