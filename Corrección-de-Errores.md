@@ -13,3 +13,6 @@
 ## Iteración 2, 3 y 4
 
      - Completadas correctamente.
+     - Nota: El diagrama de Casos de Uso tiene como fecha de última modificación el día 27/11/2019 ya que hemos
+       añadido subdiagramas a éste para hacer las iteraciones. Esto no implica que hayan sido realizados cambios en
+       él aunque la fecha de modificiación no se corresponda con la planificación.
