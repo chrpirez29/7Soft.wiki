@@ -21,3 +21,4 @@
 
      - Hemos tenido un problema ya que nuestro compañero ha realizado su tarea en el Branch4/Modulo2 cuando tenía que
        realizarlo en el Branch4/Modulo4. Ha sido un fallo técnico, esperamos que no se tenga en cuenta.
+     - Este error generará una versión nueva de la rama 4 "Modulo4 v1.4.1"
