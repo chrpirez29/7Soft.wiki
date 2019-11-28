@@ -8,9 +8,10 @@
 26/11/2019:
 
      - Hemos olvidado añadir un diagrama de secuencia a dicha iteración, será añadido en este momento.
-     - Debemos diseñar e implementar una clase objeto "Almacén" que supone dependencias entre las iteraciones 2, 3 y 4.
+     - Debemos diseñar e implementar una clase objeto "Almacén" que supone dependencias entre las iteraciones 2, 3 y 4
 
 ## Iteración 2, 3
+27/11/2019:
 
      - Completadas correctamente.
      - Nota: El diagrama de Casos de Uso tiene como fecha de última modificación el día 27/11/2019 ya que hemos
@@ -18,6 +19,7 @@
        él aunque la fecha de modificiación no se corresponda con la planificación.
 
 ## Iteración 4
+27/11/2019:
 
      - Hemos tenido un problema ya que nuestro compañero ha realizado su tarea en el Branch4/Modulo2 cuando tenía que
        realizarlo en el Branch4/Modulo4. Ha sido un fallo técnico, esperamos que no se tenga en cuenta.
