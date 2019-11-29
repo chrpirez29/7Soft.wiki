@@ -39,12 +39,13 @@ Gracias a la úlitma versión de este documento obtuvimos las bases para realiza
 
 ### [Proceso de Control y Evaluación del Proyecto](https://docs.google.com/document/d/1ZvsnzP4ufloTi2LDIF8zCJUpA5eKb_iV42Pu6rQ0NoU/edit)
 
-* 
+* Define la forma de evaluar cada una de las partes del proyecto.
 
-### [Proceso de Gestión de Configuración](https://docs.google.com/document/d/12Cf0HrbmrimEkJ2OVUaZw4uMT2PNcSNxxsJRcQ_HFzw/edit)
+### [Proceso de Gestión de Configuración](https://docs.google.com/document/d/1RThtyFEg6XHDykSvD1RgI6IldgofH3dZEX-fZLcftA4/edit)
 
 * Versión 1.0: Indicamos las versiones y las técnicas que seguiremos para asegurar el desarrollo y la integridad        del proyecto.
 * Versión 1.0.1: Añadimos el Versioning a nuestra versión anterior.
+* Versión 1.0.2: Mejor detallada.
 
 ### [Proceso de Medición](https://docs.google.com/document/d/1kWNcAiRH3AFzIeBFOEeMsGtOHHj9HYuztrJ56fMo79o/edit#heading=h.mvh6bu2vwsdz)
 
