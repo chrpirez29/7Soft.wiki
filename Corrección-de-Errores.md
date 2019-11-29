@@ -10,6 +10,10 @@ subdiagramas a éste para hacer las iteraciones. Esto no implica que hayan sido 
      - Nos hemos fijado en que no tenemos un Modelo de Gestión de Calidad que es necesario en nuestro proyecto, por
      tanto vamos a incorporarlo en este momento.
 
+29/11/2019:
+
+     - Hemos añadido los procesos que nos faltaban para establecer un nivel de madurez 2 en nuestra empresa.
+
 ## Iteración 1
 
 * 26/11/2019:
