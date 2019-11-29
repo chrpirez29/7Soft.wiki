@@ -46,9 +46,9 @@ Gracias a la úlitma versión de este documento obtuvimos las bases para realiza
 * Versión 1.0: Indicamos las versiones y las técnicas que seguiremos para asegurar el desarrollo y la integridad        del proyecto.
 * Versión 1.0.1: Añadimos el Versioning a nuestra versión anterior.
 
-### Proceso de Medición
+### [Proceso de Medición](https://docs.google.com/document/d/1kWNcAiRH3AFzIeBFOEeMsGtOHHj9HYuztrJ56fMo79o/edit#heading=h.mvh6bu2vwsdz)
 
-* 
+* Versión 1.0: Especificamos las distintas métricas y mediciones que utilizaremos en el desarrollo de nuestro proyecto.
 
 ### [Proceso de Aseguramiento de la Calidad](https://docs.google.com/document/d/1esVoA1qsBrJJ0p8eW_ClG_BSmU_DSE_FcAc2mJ8tyy0/edit)
 
