@@ -37,7 +37,7 @@ Gracias a la úlitma versión de este documento obtuvimos las bases para realiza
 
 * Definimos el ciclo de vida de nuestra empresa y valoramos por qué lo hemos elegido.
 
-### Proceso de Control y Evaluación del Proyecto
+### [Proceso de Control y Evaluación del Proyecto](https://docs.google.com/document/d/1ZvsnzP4ufloTi2LDIF8zCJUpA5eKb_iV42Pu6rQ0NoU/edit)
 
 * 
 
