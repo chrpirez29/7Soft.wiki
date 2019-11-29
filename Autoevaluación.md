@@ -1,6 +1,6 @@
 _Nota: Esta autoevaluación la hemos realizado en común_
 
-Al principio no sabíamos bien el objetivo de la práctica, eso nos hizo retrasarnos y tener bastantes dudas a la hora de tomar decisiones de cara a iniciar el proyecto. Quedábamos bastante pero notabamos que no avanzabamos porque salían problemas de todas partes que realmente eran por falta de estudio.
+Al principio no eramos capaces de identificar el objetivo de la práctica, eso nos hizo retrasarnos y tener bastantes dudas a la hora de tomar decisiones de cara a iniciar el proyecto. Quedábamos bastante pero notabamos que no avanzabamos porque salían problemas de todas partes que realmente eran por falta de estudio.
 
 Después de una tutoría nos aclaraste las ideas y realmente fue cuando sabíamos qué debíamos hacer.
 
