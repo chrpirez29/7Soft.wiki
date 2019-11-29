@@ -10,31 +10,47 @@ Empezamos detallando la infraestructura de nuestra empresa. Para ello tuvimos va
 
 Gracias a la úlitma versión de este documento obtuvimos las bases para realizar el PUD.
 
-## **Procesos utilizados en nuestro proyecto**
+## **Nivel de madurez 1 de la empresa**
 
 * Para seleccionar los procesos que ibamos a utilizar nos basamos en el Modelo de Referencia de Procesos ISO/IEC 12207.
 
-### [Plan de Gestión de Requisitos](https://docs.google.com/document/d/1apOoGgcFat5jfetp1LFLeYw0ujbsGItk0KBsK7lIC-k/edit)
+### [Proceso de Implementación](https://docs.google.com/document/d/1F5j_Ax8v5csWPAZ8FGDBKg5Zdn1VfHi6e-CQ7ZTPLX4/edit)
 
-* Definimos como realizar la obtención de los requisitos, como clasificarlos y como adecuarlos a un caso de uso.
-
-### [Proceso de Suministro](https://docs.google.com/document/d/1D8PeN4jykHVuBtafbnig_rcDiTZ2J0pUpmIt_l8YUeE/edit)
-
-* Definimos el contrato con el cliente.
+* Indicamos toda la información relativa acerca del software utilizado en el desarrollo del proyecto.
 
 ### [Proceso de Planificación](https://docs.google.com/document/d/1AuFE3NwgpKTHySs7k2YJfFjZJx7Zrxhur58jtM0C_Bs/edit)
 
 * Versión 1.0: Dejamos definido el coste que supondrá nuestro proyecto junto con su fecha de entrega, el presupuesto inicial y el salario de nuestros empleados.
 * Versión 1.0.1: Reajuste de salarios ya que se nos iba de presupuesto.
 
-### [Proceso de Implementación](https://docs.google.com/document/d/1F5j_Ax8v5csWPAZ8FGDBKg5Zdn1VfHi6e-CQ7ZTPLX4/edit)
+## **Nivel de madurez 2 de la empresa**
 
-* Indicamos toda la información relativa acerca del software utilizado en el desarrollo del proyecto.
+### [Proceso de Suministro](https://docs.google.com/document/d/1D8PeN4jykHVuBtafbnig_rcDiTZ2J0pUpmIt_l8YUeE/edit)
+
+* Definimos el contrato con el cliente.
+
+### [Plan de Gestión de Requisitos](https://docs.google.com/document/d/1apOoGgcFat5jfetp1LFLeYw0ujbsGItk0KBsK7lIC-k/edit)
+
+* Definimos como realizar la obtención de los requisitos, como clasificarlos y como adecuarlos a un caso de uso.
+
+### [Proceso de Gestión del Ciclo de Vida](https://docs.google.com/document/d/15sdaoxbnE9e2v4ZdRceM51KzTjVkK29hOUB52kwb92w/edit)
+
+* Definimos el ciclo de vida de nuestra empresa y valoramos por qué lo hemos elegido.
+
+### Proceso de Control y Evaluación del Proyecto
 
 ### [Proceso de Gestión de Configuración](https://docs.google.com/document/d/12Cf0HrbmrimEkJ2OVUaZw4uMT2PNcSNxxsJRcQ_HFzw/edit)
 
 * Versión 1.0: Indicamos las versiones y las técnicas que seguiremos para asegurar el desarrollo y la integridad        del proyecto.
 * Versión 1.0.1: Añadimos el Versioning a nuestra versión anterior.
+
+### Proceso de Medición
+
+* 
+
+### [Proceso de Aseguramiento de la Calidad](https://docs.google.com/document/d/1esVoA1qsBrJJ0p8eW_ClG_BSmU_DSE_FcAc2mJ8tyy0/edit)
+
+* Definimos en qué nos basaremos para que nuestro producto software sea de calidad.
 
 ## [Asignación de Tareas - Proceso Unificado de Desarrollo - Agenda - Planning Póker](https://docs.google.com/spreadsheets/d/11MZoiZSs2x01xpgbXsw9wXicoiz-Muhp6I6KFZ6V1Mg/edit#gid=752963104)
 
