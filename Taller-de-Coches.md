@@ -39,6 +39,8 @@ Gracias a la úlitma versión de este documento obtuvimos las bases para realiza
 
 ### Proceso de Control y Evaluación del Proyecto
 
+* 
+
 ### [Proceso de Gestión de Configuración](https://docs.google.com/document/d/12Cf0HrbmrimEkJ2OVUaZw4uMT2PNcSNxxsJRcQ_HFzw/edit)
 
 * Versión 1.0: Indicamos las versiones y las técnicas que seguiremos para asegurar el desarrollo y la integridad        del proyecto.
